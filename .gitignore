@@ -116,6 +116,9 @@ public
 tmp/
 temp/
 
+# Exclude embedded repositories
+Portfolio_Project/cvxpy/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
