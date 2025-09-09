@@ -1,4 +1,1 @@
-1. Open the project in vscode
-2. cd client
-3. npm run dev
-4. Project will start on http://localhost:3000/
+The project is a blockchain-based Pi-Coin wallet powered by React and Solidity. Users access it via MetaMask for secure transactions and blockchain interaction. Its features include market insights, an exchange, wallet management, and advanced portfolio optimization. Users securely initiate and track transactions, while portfolio optimization leverages Python libraries to analyze historical data for informed investment decisions. Overall, it's a secure, user-friendly wallet with intelligent portfolio suggestions for optimal financial management within the Pi-Coin ecosystem.
